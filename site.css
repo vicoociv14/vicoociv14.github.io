@@ -26,7 +26,7 @@ html:not(.js) .lights{display:none}
 .nav{padding:8px;border-right:1px solid var(--line);overflow:auto;scrollbar-width:none;background:rgba(255,255,255,.02)}
 .ni{display:flex;align-items:center;gap:10px;padding:9px 10px;margin-bottom:2px;border-radius:9px;text-decoration:none;transition:background-color .15s ease}
 @media (hover:hover){.ni:hover{background:rgba(255,255,255,.05)}}
-.ni[aria-current="true"]{background:rgba(77,163,255,.16)}.ni:focus-visible{outline-offset:-2px;border-radius:9px}
+.ni[aria-current="true"]{background:rgba(77,163,255,.16)}.nav .grp{font-size:12px;font-weight:600;color:var(--muted);padding:14px 10px 6px}.nav .grp:first-child{padding-top:4px}.ni:focus-visible{outline-offset:-2px;border-radius:9px}
 .ni>span{display:block;min-width:0}.ni b{display:block;font-size:14px;font-weight:600;color:var(--ink)}.ni span span{display:block;font-size:12.5px;color:var(--muted);line-height:1.35;margin-top:1px}.ni[aria-current="true"] span span{color:#B4BAC4}
 .dt:focus-visible{outline-offset:-3px;border-radius:0}
 .dt.sc::before,.dt.sc::after{content:'';position:sticky;display:block;height:24px;pointer-events:none;z-index:2}.dt::before{top:0;margin-bottom:-24px;background:linear-gradient(rgb(28,29,34),rgba(28,29,34,0))}.dt::after{bottom:0;margin-top:-24px;background:linear-gradient(rgba(28,29,34,0),rgb(28,29,34))}
@@ -131,5 +131,5 @@ html:not(.js) .wbody{overflow:visible}html:not(.js) .pj{display:block}html:not(.
 }
 @media (max-width:440px){.legend{display:grid;grid-template-columns:repeat(2,max-content);column-gap:16px}}
 /* tablet: keep phone content at a readable width */
-@media (min-width:600px) and (max-width:820px){.ab,.sk,.case{max-width:680px;margin-left:auto;margin-right:auto}.nav ul{max-width:664px;margin:0 auto}.figs.n3{grid-template-columns:repeat(3,minmax(0,1fr))}.figs.n3 .fig:last-child{grid-column:auto}}
+@media (min-width:600px) and (max-width:820px){.ab,.sk,.case{max-width:680px;margin-left:auto;margin-right:auto}.nav ul,.nav .grp{max-width:664px;margin-left:auto;margin-right:auto}.figs.n3{grid-template-columns:repeat(3,minmax(0,1fr))}.figs.n3 .fig:last-child{grid-column:auto}}
 .legal-m{display:none}
